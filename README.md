@@ -1,5 +1,7 @@
 # LaboratorioVR
 
+*[Read this in English](README.en.md)*
+
 Laboratório de química em Realidade Virtual feito em Unity. Projeto de faculdade
 com interação por *gaze* (olhar), suporte a Google Cardboard e controle por
 giroscópio do celular.
